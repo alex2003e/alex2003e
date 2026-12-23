@@ -2,7 +2,10 @@
 
 <img src="assets/header.svg" width="100%" alt="Ali Alexander Rayo, desarrollador backend en Medellín. Lema: Sigue, persiste y consigue.">
 
-[`[ cv web ]`](https://ali-rayo-cv.vercel.app/v2) &nbsp; [`[ linkedin ]`](https://www.linkedin.com/in/ali-rayo/) &nbsp; [`[ correo ]`](mailto:alirayopuches@gmail.com)
+<a href="https://ali-rayo-cv.vercel.app/v2"><img src="assets/btn-web.svg" alt="CV web" height="40"></a>&nbsp;
+<a href="https://www.linkedin.com/in/ali-rayo/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>&nbsp;
+<a href="mailto:alirayopuches@gmail.com"><img src="assets/btn-correo.svg" alt="Correo" height="40"></a>&nbsp;
+<a href="https://github.com/alex2003e?tab=repositories"><img src="assets/btn-repos.svg" alt="Repositorios" height="40"></a>
 
 </div>
 

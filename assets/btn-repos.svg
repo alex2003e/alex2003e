@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="107" height="40" viewBox="0 0 107 40" role="img" aria-label="repos">
+<rect x=".5" y=".5" width="106" height="39" rx="8" fill="#0C1222" stroke="#1F2A40"/>
+<g fill="none" stroke="#2EE6F2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 15l-5 5 5 5M23.5 15l5 5-5 5M21.6 13.2l-3.2 13.6"/></g>
+<text x="38" y="25" fill="#E8EEF5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15">repos</text>
+</svg>

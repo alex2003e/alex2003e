@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="40" viewBox="0 0 116 40" role="img" aria-label="correo">
+<rect x=".5" y=".5" width="115" height="39" rx="8" fill="#0C1222" stroke="#1F2A40"/>
+<g fill="none" stroke="#2EE6F2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="13.5" width="18" height="13" rx="2"/><path d="M11.8 14.6l8.2 6.4 8.2-6.4"/></g>
+<text x="38" y="25" fill="#E8EEF5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15">correo</text>
+</svg>
